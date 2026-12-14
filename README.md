@@ -1,1 +1,5 @@
-# Aprendizaje-Aut-nomo-2-Marcos-Preciado
+- Nombre del proyecto: Piedra Papel o Tijera
+- Integrantes: Marcos Sebastián Preciado Leon
+- Objetivo del sistema: Desarrollar un juego de piedra, papel o tijera que permita al usuario competir contra la máquina y consultar el resultado y el marcador.
+- Descripción de funcionalidades: El sistema recibe la jugada del usuario, genera una jugada para la máquina, determina quién gana cada ronda, actualiza los contadores de victorias y empates, y muestra el resultado.
+- Fecha: 13 de diciembre del 2026
